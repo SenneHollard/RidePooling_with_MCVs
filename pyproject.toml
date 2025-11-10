@@ -1,0 +1,15 @@
+[project]
+name = "RIDEPOOLING_WITH_MCVS"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "librosa>=0.11.0",
+    "numpy>=2.3.2",
+    "opencv-python>=4.11.0.86",
+    "pandas>=2.3.2",
+    "matplotlib>=3.9.0",
+    "sounddevice>=0.4.6",
+    "pyfakefs>=5.9.3",
+]
